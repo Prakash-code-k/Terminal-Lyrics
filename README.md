@@ -8,9 +8,12 @@ Animated terminal lyrics player built in Java using:
 
 ## Run
 
-Compile and run :
+Compile:
 
 ```bash
 javac lyrics.java
+```
+Run:
+```bash
 java lyrics
 ```
